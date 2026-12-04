@@ -8,7 +8,7 @@ I work on **AI Reliability Engineering**: how to know an AI agent did what it sa
 
 I founded [Qualixar](https://github.com/qualixar), my independent research initiative, where I publish the tools and the papers behind them. My day job is enterprise solution architecture: 16 years in IT, and 5× Global Technology Innovation Award winner (2021–2025).
 
-**18** open-source products · **10** arXiv preprints · **551** GitHub stars
+**18** open-source products · **10** arXiv preprints · **555** GitHub stars
 
 [qualixar.com](https://qualixar.com) · [varunpratap.com](https://www.varunpratap.com) · [YouTube](https://www.youtube.com/@Qualixar-AI) · [X](https://x.com/varunPbhardwaj) · [LinkedIn](https://linkedin.com/in/varun-pratap-bhardwaj-7ab63742) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=CRRPXkwAAAAJ)
 
@@ -67,4 +67,4 @@ arXiv records are preprints, not peer review. Each paper states its assumptions,
 
 </details>
 
-<sub>Tables, counts and downloads refresh automatically every day from [one product list](https://github.com/qualixar/.github/blob/main/data/products.json). Last build: 2026-12-03.</sub>
+<sub>Tables, counts and downloads refresh automatically every day from [one product list](https://github.com/qualixar/.github/blob/main/data/products.json). Last build: 2026-12-04.</sub>
