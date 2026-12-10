@@ -8,13 +8,13 @@ I work on **AI Reliability Engineering**: how to know an AI agent did what it sa
 
 I founded [Qualixar](https://github.com/qualixar), my independent research initiative, where I publish the tools and the papers behind them. My day job is enterprise solution architecture: 16 years in IT, and 5× Global Technology Innovation Award winner (2021–2025).
 
-**18** open-source products · **10** arXiv preprints · **578** GitHub stars
+**19** open-source products · **10** arXiv preprints · **586** GitHub stars
 
 [qualixar.com](https://qualixar.com) · [varunpratap.com](https://www.varunpratap.com) · [YouTube](https://www.youtube.com/@Qualixar-AI) · [X](https://x.com/varunPbhardwaj) · [LinkedIn](https://linkedin.com/in/varun-pratap-bhardwaj-7ab63742) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=CRRPXkwAAAAJ)
 
 ### ⭐ [SuperLocalMemory](https://github.com/qualixar/superlocalmemory): the flagship
 
-Local-first memory for AI agents. Claude Code, Codex, Cursor and other MCP clients keep project context across sessions, and every recall points back to its source. **215k+ downloads** across npm and PyPI. Backed by 4 arXiv preprints.
+Local-first memory for AI agents. Claude Code, Codex, Cursor and other MCP clients keep project context across sessions, and every recall points back to its source. **218k+ downloads** across npm and PyPI. Backed by 4 arXiv preprints.
 
 [![stars](https://img.shields.io/github/stars/qualixar/superlocalmemory?style=for-the-badge&label=stars&color=f5b301&labelColor=2b2b2b)](https://github.com/qualixar/superlocalmemory) [![npm](https://img.shields.io/npm/dt/superlocalmemory?style=for-the-badge&label=npm&color=cb3837&labelColor=2b2b2b)](https://www.npmjs.com/package/superlocalmemory) [![pypi](https://img.shields.io/pepy/dt/superlocalmemory?style=for-the-badge&label=pypi&color=3775a9&labelColor=2b2b2b)](https://pypi.org/project/superlocalmemory/) [![release](https://img.shields.io/github/v/release/qualixar/superlocalmemory?style=for-the-badge&label=release&color=3b82f6&labelColor=2b2b2b)](https://github.com/qualixar/superlocalmemory/releases)
 
@@ -39,11 +39,12 @@ npm install -g superlocalmemory
 
 | Product | What it does | Proof |
 | --- | --- | --- |
+| **[Qualixar Browse](https://github.com/qualixar/qualixar-browse)**<br><sub>Browsing · [Start →](https://github.com/qualixar/qualixar-browse#install-in-one-command)</sub> | The $0 five-lane headless browser and Google Ultra research orchestrator for Antigravity, Claude Code, Codex, and Cursor: HTTP, Lightpanda 1.0, NotebookLM, async Gemini Ultra, and isolated Chrome/Patchright — fail-closed on CAPTCHAs and 2FA. | ![stars](https://img.shields.io/github/stars/qualixar/qualixar-browse?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/qualixar-browse?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 9 Dec 2026</sub> |
 | **[Antigravity Studio](https://github.com/qualixar/antigravity-studio)**<br><sub>AI studio · [Start →](https://qualixar.com/products/antigravity-studio)</sub> | Turn one story brief in Google Antigravity into brand photos, website, cast-locked video, 3D store, soundtrack, and 4K ad across 7 Google AI tools — with Director Mode and 6 fail-closed gates ([film](https://youtu.be/DeZQVBWT-8I)). | ![stars](https://img.shields.io/github/stars/qualixar/antigravity-studio?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/antigravity-studio?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 2 Dec 2026</sub> |
 | **[Claude Bot Bridge](https://github.com/qualixar/claude-bot-bridge)**<br><sub>Bots · [Start →](https://qualixar.com/products/claude-bot-bridge)</sub> | Claude Code hands tasks to Meta's Muse: a quick chat on your Mac, or a job on a task board you host. | ![stars](https://img.shields.io/github/stars/qualixar/claude-bot-bridge?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/claude-bot-bridge?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 20 Nov 2026</sub> |
 | **[touchless-mac](https://github.com/qualixar/touchless-mac)**<br><sub>Interfaces · [Start →](https://qualixar.com/products/touchless-mac)</sub> | Control your Mac with your hand through the built-in camera. Fully local, written in Rust, with a video course. | ![stars](https://img.shields.io/github/stars/qualixar/touchless-mac?style=flat&label=%E2%98%85&color=f5b301&labelColor=2b2b2b) ![release](https://img.shields.io/github/v/release/qualixar/touchless-mac?style=flat&label=&color=3b82f6&labelColor=2b2b2b)<br><sub>shipped 30 Oct 2026</sub> |
 
-All 18 products, with setup guides, are on **[github.com/qualixar](https://github.com/qualixar)**.
+All 19 products, with setup guides, are on **[github.com/qualixar](https://github.com/qualixar)**.
 
 ### Research
 
@@ -67,4 +68,4 @@ arXiv records are preprints, not peer review. Each paper states its assumptions,
 
 </details>
 
-<sub>Tables, counts and downloads refresh automatically every day from [one product list](https://github.com/qualixar/.github/blob/main/data/products.json). Last build: 2026-12-09.</sub>
+<sub>Tables, counts and downloads refresh automatically every day from [one product list](https://github.com/qualixar/.github/blob/main/data/products.json). Last build: 2026-12-10.</sub>
